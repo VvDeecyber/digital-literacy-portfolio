@@ -18,5 +18,5 @@ THE NEW AGE OF HUMAN
  THE TOOL I USE IS : CHATGPT
 
 ## Contact
- CONTACT : https://facebbok.com/Doommhh
+ CONTACT : **[Profile](https://facebbok.com/Doommhh)**
  
