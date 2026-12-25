@@ -1,7 +1,9 @@
 # digital-literacy-portfolio
+## About me
 I am a software engineer student at CADT you can call me DEE
-WHAT I HAD LEARNED THROUGHOUT MY STUDIES
 
+## What I learned
+WHAT I HAD LEARNED THROUGHOUT MY STUDIES
 Some things to know about AI
 THE NEW AGE OF HUMAN
  AI and technology are advancing rapidly, changing the way we live and think.
@@ -11,7 +13,10 @@ THE NEW AGE OF HUMAN
  The future belongs to those who adapt, keep learning, and use technology to build a better world.
 
  it's inevitable to ignore the changes in the technology we use so it's better to move forward instead of rejecting AI entirely because you don't want to lose your traditional ways of doing things
+
+ ## Tools I used
  THE TOOL I USE IS : CHATGPT
 
+## Contact
  CONTACT : https://facebbok.com/Doommhh
  
